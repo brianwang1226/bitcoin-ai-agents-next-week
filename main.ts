@@ -21,6 +21,7 @@ const MAX_CHARS = 280;
 // 59.3% of the 280 gate. Grounded: BTC $49,000 on 2026-12-05 03:50 CST
 // (CoinGecko, -4.85% 24h), so $52,000 then back to $49,000 is a plausible
 // round trip, not a fantasy.
+// Rev 2 (2026-12-05 04:20 CST): comment-only revision, entry unchanged.
 const ENTRY =
   "Next week 40,000 AI agents will buy Bitcoin at $52,000 after reading the same tweet, then sell it to each other at $49,000 and call the loss 'collaborative learning.'";
 
